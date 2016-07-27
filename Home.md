@@ -1,1 +1,8 @@
-Welcome to the InterajeWallet wiki!
+**Funcionalidades:**
+-Pegar saldo
+-Sacar
+-Depositar
+
+**Ferramentas utilizadas:**
+-Implementação do Sqlite
+-Implementação do Realm

@@ -1,4 +1,4 @@
-## **Pré-requisitos:**
+## ** Pré-requisitos: **
 1. Suporta apenas Java para Android.
 2. Usa Android Studio >= 1.5.1.
 3. JDK version >=7.

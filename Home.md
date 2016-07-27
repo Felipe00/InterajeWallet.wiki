@@ -4,5 +4,5 @@
 * Depositar
 
 **Ferramentas utilizadas:**
-* [Implementação do Sqlite](/SQLiteImpl)
-* Implementação do Realm
+* [Implementação do Sqlite](https://goo.gl/geyh9T)
+* [Implementação do Realm](https://goo.gl/qNLUJp)

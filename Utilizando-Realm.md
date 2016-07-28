@@ -1,7 +1,7 @@
 ## ** Pré-requisitos: **
 1. Suporta apenas Java para Android.
 2. Usa Android Studio >= 1.5.1.
-3. JDK version >=7.
+3. JDK version >= 7.
 4. Suporta todas as versões do android a partir da API LEVEL 9 (Android 2.3 Gingerbread & above).
 
 ## ** Instalação e Configuração **
